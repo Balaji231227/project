@@ -1,45 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-  <h1>Balaji V</h1>
-  <nav>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I am a beginner web developer.</p>
-</section> 
-<section id="skills">
-    <h2>Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>Java</li>
-        <li>CSS</li>
-    </ul>
-</section>
-<section id="contact">
-    <h2>Contact Me</h2>
-    <form>
-        <label>Name:</label><br>
-        <input type="text" required><br><br>
-        <label>Email:</label><br>
-        <input type="email" required><br><br>
-        <label>Message:</label><br>
-        <textarea required></textarea><br><br>
-        <button type="submit">Send</button>
-    </form>
-</section>
-<img src="img/balaji.jpg" alt="150">
+    <header class="navbar">
+        <h1 class="logo">MyWebsite</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Welcome to CSS Learning</h2>
+        <p>Build beautiful, responsive websites step by step.</p>
+        <button class="btn">Get Started</button>
+    </section>
+    <section class="cards">
+        <div class="card">
+            <h3>Flexbox</h3>
+            <p>Align and distribute space efficiently.</p>
+        </div>
+        <div class="card">
+            <h3>Grid</h3>
+            <p>Create powerful two-dimensional layouts.</p>
+        </div>
+        <div class="card">
+            <h3>Responsive</h3>
+            <p>Design for all screen sizes.</p>
+        </div>
+    </section>
+    <section class="form-section">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <button class="btn">Submit</button>
+        </form>
+    </section>
+    <footer class="footer">
+        <p>© 2026 MyWebsite | All Rights Reserved</p>
+    </footer>
 
-</header>
 </body>
 </html>
+
