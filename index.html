@@ -2,35 +2,46 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Modern Brew Coffee</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Layouts</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="theme-light">
 
-<header>
-    <nav class="navbar">
-        <h1 class="logo">Modern Brew</h1>
-        <ul class="nav-links">
-            <li><a href="index.html">| Home | </a></li>
-            <li><a href="about.html"> About | </a></li>
-            <li><a href="menu.html"> Menu | </a></li>
-            <li><a href="contact.html"> Contact| </a></li>
-        </ul>
-        <button id="menu-toggle">☰</button>
-    </nav>
-</header>
-
-<section class="hero">
-    <h2>Freshly Brewed Happiness ☕</h2>
-    <p>Experience the finest coffee crafted with passion.</p>
-    <a href="menu.html" class="btn">View Menu</a>
-</section>
-
-<footer>
-    <p>© 2026 Modern Brew Coffee Shop</p>
-</footer>
-
-<script src="js/script.js"></script>
+    <header class="header">
+        <h1 class="header__title">Modern Layouts Dashboard</h1>
+        <button class="btn btn--primary" id="themeToggle">Toggle Theme</button>
+    </header>
+    <div class="layout">
+        <aside class="sidebar">
+            <nav class="sidebar__nav">
+                <a href="#" class="sidebar__link sidebar__link--active">Home</a>
+                <a href="#" class="sidebar__link">Projects</a>
+                <a href="#" class="sidebar__link">Skills</a>
+                <a href="#" class="sidebar__link">Contact</a>
+            </nav>
+        </aside>
+        <main class="content">
+            <section class="card card--animated">
+                <h2 class="card__title">CSS Grid</h2>
+                <p class="card__text">Responsive 2D layout system.</p>
+            </section>
+            <section class="card card--animated">
+                <h2 class="card__title">Flexbox</h2>
+                <p class="card__text">Flexible 1D alignment tool.</p>
+            </section>
+            <section class="card card--animated">
+                <h2 class="card__title">Animations</h2>
+                <p class="card__text">Smooth transitions & effects.</p>
+            </section>
+            <section class="card card--animated">
+                <h2 class="card__title">BEM</h2>
+                <p class="card__text">Clean and scalable CSS naming.</p>
+            </section>
+        </main>
+    </div>
+    <footer class="footer">
+        <p class="footer__text">© 2026 Modern Layouts Project</p>
+    </footer>
+<script src="script.js"></script>
 </body>
 </html>
